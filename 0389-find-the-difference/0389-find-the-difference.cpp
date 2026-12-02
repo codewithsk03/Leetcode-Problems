@@ -1,32 +1,17 @@
-
 class Solution {
 public:
     char findTheDifference(string s, string t) {
 
-        int n = s.length();
-        int m = t.length();
+        char ans = 0;
 
-        vector<bool> visited(m, false);
-
-        for(int i = 0; i < n; i++) {
-
-            for(int j = 0; j < m; j++) {
-
-                if(s[i] == t[j] && visited[j] == false) {
-
-                    visited[j] = true;
-                    break;
-                }
-            }
+        for(int i = 0; i < s.length(); i++) {
+            ans = ans ^ s[i];
         }
 
-        for(int j = 0; j < m; j++) {
-
-            if(visited[j] == false) {
-                return t[j];
-            }
+        for(int i = 0; i < t.length(); i++) {
+            ans = ans ^ t[i];
         }
 
-        return ' ';
+        return ans;
     }
 };
