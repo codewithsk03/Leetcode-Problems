@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0015-3sum/) | Medium |
+| [0242-valid-anagram](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0242-valid-anagram/) | Easy |
 | [0389-find-the-difference](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0389-find-the-difference/) | Easy |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 ## Dynamic Programming
@@ -35,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0001-two-sum/) | Easy |
+| [0242-valid-anagram](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0242-valid-anagram/) | Easy |
 | [0389-find-the-difference](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0389-find-the-difference/) | Easy |
 ## Database
 | Problem Name | Difficulty |
@@ -118,6 +120,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0125-valid-palindrome](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0125-valid-palindrome/) | Easy |
+| [0242-valid-anagram](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0344-reverse-string/) | Easy |
 | [0389-find-the-difference](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0389-find-the-difference/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1768-merge-strings-alternately/) | Easy |
