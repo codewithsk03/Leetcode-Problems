@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0001-two-sum/) | Easy |
 | [0015-3sum](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0015-3sum/) | Medium |
+| [0066-plus-one](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0066-plus-one/) | Easy |
 | [0078-subsets](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0090-subsets-ii/) | Medium |
 | [0174-dungeon-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0174-dungeon-game/) | Hard |
@@ -99,6 +100,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0066-plus-one](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0066-plus-one/) | Easy |
 | [0509-fibonacci-number](https://github.com/codewithsk03/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 ## Recursion
 | Problem Name | Difficulty |
