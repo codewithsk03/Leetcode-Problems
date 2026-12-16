@@ -111,6 +111,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0002-add-two-numbers/) | Medium |
 | [0013-roman-to-integer](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0066-plus-one](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0066-plus-one/) | Easy |
 | [0509-fibonacci-number](https://github.com/codewithsk03/Leetcode-Problems/tree/master/0509-fibonacci-number) |
@@ -118,6 +119,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0002-add-two-numbers/) | Medium |
 | [0509-fibonacci-number](https://github.com/codewithsk03/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 ## Memoization
 | Problem Name | Difficulty |
@@ -186,4 +188,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0657-robot-return-to-origin](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0682-baseball-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0682-baseball-game/) | Easy |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1275-find-winner-on-a-tic-tac-toe-game/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->
