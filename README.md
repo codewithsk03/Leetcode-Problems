@@ -118,6 +118,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0013-roman-to-integer](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0066-plus-one](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0066-plus-one/) | Easy |
 | [0509-fibonacci-number](https://github.com/codewithsk03/Leetcode-Problems/tree/master/0509-fibonacci-number) |
+| [1041-robot-bounded-in-circle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1041-robot-bounded-in-circle/) | Medium |
 | [1822-sign-of-the-product-of-an-array](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -150,6 +151,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0459-repeated-substring-pattern](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0657-robot-return-to-origin](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0709-to-lower-case](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0709-to-lower-case/) | Easy |
+| [1041-robot-bounded-in-circle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1041-robot-bounded-in-circle/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1768-merge-strings-alternately/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -190,6 +192,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0657-robot-return-to-origin](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0682-baseball-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0682-baseball-game/) | Easy |
+| [1041-robot-bounded-in-circle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1041-robot-bounded-in-circle/) | Medium |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1275-find-winner-on-a-tic-tac-toe-game/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
