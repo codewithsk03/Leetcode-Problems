@@ -127,6 +127,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0066-plus-one](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0066-plus-one/) | Easy |
 | [0509-fibonacci-number](https://github.com/codewithsk03/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 | [1041-robot-bounded-in-circle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1041-robot-bounded-in-circle/) | Medium |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
