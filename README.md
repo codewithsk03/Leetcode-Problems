@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0174-dungeon-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0174-dungeon-game/) | Hard |
 | [0283-move-zeroes](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0283-move-zeroes/) | Easy |
 | [0682-baseball-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0682-baseball-game/) | Easy |
+| [0860-lemonade-change](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0860-lemonade-change/) | Easy |
 | [0896-monotonic-array](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0896-monotonic-array/) | Easy |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1275-find-winner-on-a-tic-tac-toe-game/) | Easy |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1491-average-salary-excluding-the-minimum-and-maximum-salary/) | Easy |
@@ -27,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0860-lemonade-change](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0860-lemonade-change/) | Easy |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
