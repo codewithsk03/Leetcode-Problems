@@ -48,6 +48,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0174-dungeon-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0174-dungeon-game/) | Hard |
 | [0509-fibonacci-number](https://github.com/codewithsk03/Leetcode-Problems/tree/master/0509-fibonacci-number) |
+| [2262-total-appeal-of-a-string](https://github.com/codewithsk03/Leetcode-Problems/tree/main/2262-total-appeal-of-a-string/) | Hard |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -65,6 +66,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0242-valid-anagram/) | Easy |
 | [0389-find-the-difference](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0389-find-the-difference/) | Easy |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1275-find-winner-on-a-tic-tac-toe-game/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/codewithsk03/Leetcode-Problems/tree/main/2262-total-appeal-of-a-string/) | Hard |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -176,6 +178,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0709-to-lower-case](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0709-to-lower-case/) | Easy |
 | [1041-robot-bounded-in-circle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1041-robot-bounded-in-circle/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1768-merge-strings-alternately/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/codewithsk03/Leetcode-Problems/tree/main/2262-total-appeal-of-a-string/) | Hard |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
