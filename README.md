@@ -19,6 +19,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0860-lemonade-change](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0860-lemonade-change/) | Easy |
 | [0896-monotonic-array](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0896-monotonic-array/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0976-largest-perimeter-triangle/) | Easy |
+| [1232-check-if-it-is-a-straight-line](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1275-find-winner-on-a-tic-tac-toe-game/) | Easy |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1491-average-salary-excluding-the-minimum-and-maximum-salary/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
@@ -136,6 +137,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0509-fibonacci-number](https://github.com/codewithsk03/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 | [0976-largest-perimeter-triangle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1041-robot-bounded-in-circle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1041-robot-bounded-in-circle/) | Medium |
+| [1232-check-if-it-is-a-straight-line](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 ## Recursion
@@ -231,4 +233,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0976-largest-perimeter-triangle/) | Easy |
+## Geometry
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1232-check-if-it-is-a-straight-line](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
 <!---LeetCode Topics End-->
