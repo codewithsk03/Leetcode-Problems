@@ -134,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0013-roman-to-integer](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0050-powx-n](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0066-plus-one/) | Easy |
+| [0067-add-binary](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0067-add-binary/) | Medium |
 | [0509-fibonacci-number](https://github.com/codewithsk03/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 | [0976-largest-perimeter-triangle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1041-robot-bounded-in-circle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1041-robot-bounded-in-circle/) | Medium |
@@ -165,6 +166,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0013-roman-to-integer](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0058-length-of-last-word](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0058-length-of-last-word/) | Easy |
+| [0067-add-binary](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0067-add-binary/) | Medium |
 | [0125-valid-palindrome](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0344-reverse-string/) | Easy |
@@ -182,6 +184,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0067-add-binary/) | Medium |
 | [0078-subsets](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0090-subsets-ii/) | Medium |
 | [0389-find-the-difference](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0389-find-the-difference/) | Easy |
@@ -213,6 +216,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0054-spiral-matrix/) | Medium |
+| [0067-add-binary](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0067-add-binary/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0682-baseball-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0682-baseball-game/) | Easy |
 | [1041-robot-bounded-in-circle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1041-robot-bounded-in-circle/) | Medium |
