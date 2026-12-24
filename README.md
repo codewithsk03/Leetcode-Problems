@@ -134,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0002-add-two-numbers/) | Medium |
 | [0013-roman-to-integer](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0013-roman-to-integer/) | Easy |
+| [0043-multiply-strings](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0043-multiply-strings/) | Medium |
 | [0050-powx-n](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0067-add-binary/) | Medium |
@@ -167,6 +168,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0013-roman-to-integer/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0043-multiply-strings](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0043-multiply-strings/) | Medium |
 | [0058-length-of-last-word](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0058-length-of-last-word/) | Easy |
 | [0067-add-binary](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0067-add-binary/) | Medium |
 | [0125-valid-palindrome](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0125-valid-palindrome/) | Easy |
@@ -218,6 +220,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0043-multiply-strings](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0043-multiply-strings/) | Medium |
 | [0054-spiral-matrix](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0054-spiral-matrix/) | Medium |
 | [0067-add-binary](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0067-add-binary/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0657-robot-return-to-origin/) | Easy |
