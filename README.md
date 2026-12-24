@@ -138,6 +138,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0050-powx-n](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0067-add-binary/) | Medium |
+| [0319-bulb-switcher](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0319-bulb-switcher/) | Medium |
 | [0509-fibonacci-number](https://github.com/codewithsk03/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 | [0976-largest-perimeter-triangle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1041-robot-bounded-in-circle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1041-robot-bounded-in-circle/) | Medium |
@@ -247,4 +248,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1232-check-if-it-is-a-straight-line](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
