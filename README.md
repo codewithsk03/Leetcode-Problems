@@ -139,6 +139,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0066-plus-one](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0067-add-binary/) | Medium |
 | [0319-bulb-switcher](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0319-bulb-switcher/) | Medium |
+| [0445-add-two-numbers-ii](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0509-fibonacci-number](https://github.com/codewithsk03/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 | [0672-bulb-switcher-ii](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0976-largest-perimeter-triangle/) | Easy |
@@ -220,6 +221,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0445-add-two-numbers-ii](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0682-baseball-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0682-baseball-game/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/codewithsk03/Leetcode-Problems/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Simulation
@@ -238,6 +240,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0002-add-two-numbers](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0206-reverse-linked-list/) | Easy |
+| [0445-add-two-numbers-ii](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0445-add-two-numbers-ii/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
