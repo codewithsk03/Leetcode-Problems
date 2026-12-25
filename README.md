@@ -140,6 +140,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0067-add-binary](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0067-add-binary/) | Medium |
 | [0319-bulb-switcher](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0319-bulb-switcher/) | Medium |
 | [0509-fibonacci-number](https://github.com/codewithsk03/Leetcode-Problems/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1041-robot-bounded-in-circle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1041-robot-bounded-in-circle/) | Medium |
 | [1232-check-if-it-is-a-straight-line](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1232-check-if-it-is-a-straight-line/) | Easy |
@@ -194,6 +195,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0078-subsets](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0090-subsets-ii/) | Medium |
 | [0389-find-the-difference](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0389-find-the-difference/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -252,4 +254,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0319-bulb-switcher/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0672-bulb-switcher-ii/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0672-bulb-switcher-ii/) | Medium |
 <!---LeetCode Topics End-->
