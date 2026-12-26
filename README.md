@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1822-sign-of-the-product-of-an-array](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/codewithsk03/Leetcode-Problems/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/codewithsk03/Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -43,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1491-average-salary-excluding-the-minimum-and-maximum-salary/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/codewithsk03/Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -67,6 +69,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0389-find-the-difference](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0389-find-the-difference/) | Easy |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1275-find-winner-on-a-tic-tac-toe-game/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/codewithsk03/Leetcode-Problems/tree/main/2262-total-appeal-of-a-string/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/codewithsk03/Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -234,6 +237,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0682-baseball-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0682-baseball-game/) | Easy |
 | [1041-robot-bounded-in-circle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1041-robot-bounded-in-circle/) | Medium |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1275-find-winner-on-a-tic-tac-toe-game/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/codewithsk03/Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
