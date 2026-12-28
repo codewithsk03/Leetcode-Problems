@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/codewithsk03/Leetcode-Problems/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/codewithsk03/Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/codewithsk03/Leetcode-Problems/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -278,4 +279,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0672-bulb-switcher-ii/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/codewithsk03/Leetcode-Problems/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 <!---LeetCode Topics End-->
