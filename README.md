@@ -26,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1672-richest-customer-wealth](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/codewithsk03/Leetcode-Problems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/codewithsk03/Leetcode-Problems/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/codewithsk03/Leetcode-Problems/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3842-toggle-light-bulbs](https://github.com/codewithsk03/Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -71,6 +72,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0242-valid-anagram/) | Easy |
 | [0389-find-the-difference](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0389-find-the-difference/) | Easy |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1275-find-winner-on-a-tic-tac-toe-game/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/codewithsk03/Leetcode-Problems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/codewithsk03/Leetcode-Problems/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3842-toggle-light-bulbs](https://github.com/codewithsk03/Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Database
@@ -194,6 +196,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0709-to-lower-case](https://github.com/codewithsk03/Leetcode-Problems/tree/main/0709-to-lower-case/) | Easy |
 | [1041-robot-bounded-in-circle](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1041-robot-bounded-in-circle/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/codewithsk03/Leetcode-Problems/tree/main/1768-merge-strings-alternately/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/codewithsk03/Leetcode-Problems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/codewithsk03/Leetcode-Problems/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3894-traffic-signal-color](https://github.com/codewithsk03/Leetcode-Problems/tree/main/3894-traffic-signal-color/) | Easy |
 ## Backtracking
@@ -298,4 +301,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/codewithsk03/Leetcode-Problems/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/codewithsk03/Leetcode-Problems/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 <!---LeetCode Topics End-->
